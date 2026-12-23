@@ -1,11 +1,14 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "nk-rtl-to-gdsii-precheck"
 version = "0.1.0"
 description = "Evidence-driven RTL verification and synthesis precheck by NK Verif Labs"
+authors = [{name = "NK Verif Labs", email = "nkveriflabs@gmail.com"}]
+license = "LicenseRef-Proprietary"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["PyYAML>=6.0"]
 
