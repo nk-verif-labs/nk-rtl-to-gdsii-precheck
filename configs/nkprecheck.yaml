@@ -1,0 +1,20 @@
+project:
+  name: sky130_cf_precheck_template
+  top_module: user_macro
+
+rtl:
+  source_dirs:
+    - rtl
+  extensions:
+    - .v
+    - .sv
+
+verification:
+  enabled: true
+  simulators:
+    - verilator
+    - icarus
+
+synthesis:
+  enabled: true
+  tool: yosys
